@@ -1,7 +1,3 @@
-Welcome to the cs_study wiki!
-<div class="A e  " style="color: rgb(204, 204, 204); display: flex; gap: 0px; align-items: flex-start; padding: 8px 0px 8px 30px; flex-direction: column; position: relative; user-select: text; font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span class="o" style="width: 1467.21px; text-wrap: wrap; overflow-x: hidden;"><pre style="overflow-x: auto; max-width: 100%; white-space: pre; padding: 8px; border-radius: 4px; margin: 8px 0px; box-sizing: border-box;"><code class="language-markdown" style="font-family: monospace; color: rgb(208, 208, 208); background-color: rgb(60, 60, 60); padding: 2px 4px; border-radius: 3px; font-size: 0.9em; word-break: break-word;"># 📌 Wiki 소개
-
-단순 기능 구현을 넘어 성능 병목과 장애 상황을 적극적으로 해결하고 개선한 경험들을 Wiki에 상세히 기록했습니다.
 
 ---
 
